@@ -1,0 +1,8 @@
+{
+  "name": "@ipw-workspace/backend-api",
+  "version": "0.0.0",
+  "private": true,
+  "dependencies": {
+    "hono": "^4.9.2"
+  }
+}

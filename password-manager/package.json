@@ -1,0 +1,11 @@
+{
+  "name": "@ipw-workspace/password-manager",
+  "version": "0.0.1",
+  "private": true,
+  "dependencies": {
+    "@ant-design/icons": "^6.0.0",
+    "@ipw-workspace/shared-components": "workspace:*",
+    "antd": "^5.27.0",
+    "nuqs": "^2.4.3"
+  }
+}

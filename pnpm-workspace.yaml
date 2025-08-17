@@ -1,0 +1,7 @@
+packages:
+  - 'packages/*'
+  - 'password-manager'
+  - 'backend-api'
+  - 'official-website'
+  - 'cli'
+  - 'libs/*'

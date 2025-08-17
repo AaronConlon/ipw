@@ -1,0 +1,10 @@
+{
+  "name": "@ipw-workspace/cli",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "echo 'CLI development not implemented yet'",
+    "build": "echo 'CLI build not implemented yet'",
+    "test": "echo 'CLI tests not implemented yet'"
+  }
+}

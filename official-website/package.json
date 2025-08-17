@@ -1,0 +1,10 @@
+{
+  "name": "@ipw-workspace/official-website",
+  "version": "0.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "echo 'Official website development not implemented yet'",
+    "build": "echo 'Official website build not implemented yet'",
+    "test": "echo 'Official website tests not implemented yet'"
+  }
+}

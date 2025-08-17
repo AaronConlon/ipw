@@ -1,0 +1,22 @@
+{
+  "extends": "./tsconfig.base.json",
+  "compileOnSave": false,
+  "files": [],
+  "references": [
+    {
+      "path": "./password-manager"
+    },
+    {
+      "path": "./official-website"
+    },
+    {
+      "path": "./backend-api"
+    },
+    {
+      "path": "./cli"
+    },
+    {
+      "path": "./libs/shared-components"
+    }
+  ]
+}
